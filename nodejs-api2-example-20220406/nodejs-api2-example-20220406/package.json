@@ -1,0 +1,19 @@
+{
+  "name": "@3t/ic-mw2-api",
+  "version": "0.0.0",
+  "description": "Multi Wallet API 2.0",
+  "author": "Leven",
+  "private": true,
+  "scripts": {
+    "server": "node index.js"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "axios": "^0.21.1",
+    "crypto-js": "^4.0.0"
+  },
+  "engines": {
+    "node": ">= 6.0.0",
+    "npm": ">= 3.0.0"
+  }
+}
